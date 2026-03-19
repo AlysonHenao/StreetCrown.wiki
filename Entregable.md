@@ -9,25 +9,25 @@ StreetCrown es una plataforma web de comercio electrónico enfocada en la venta 
 El sistema permite a los usuarios explorar un catálogo de productos, visualizar detalles, agregar productos al carrito, realizar pedidos y dejar reseñas.
 Adicionalmente, cuenta con un panel de administración que permite gestionar productos, categorías y pedidos.
 
-### Actores:
-**Usuario final**
+### Actores
+**Usuario final:**
 - Navega el catálogo
 - Agrega productos al carrito
 - Realiza pedidos
 - Consulta historial de pedidos
 - Deja reseñas
 
-**Administrador**
+**Administrador:**
 - Gestiona productos (CRUD)
 - Gestiona categorías (CRUD)
 - Consulta pedidos
 - Administra el estado de pedidos
 
-## Alcance
+### Alcance
 
 El sistema StreetCrown incluye las siguientes funcionalidades:
 
-### Para el usuario final:
+**Para el usuario final:**
 - Visualización del catálogo de productos
 - Consulta del detalle de cada producto
 - Agregar y eliminar productos del carrito
@@ -36,12 +36,12 @@ El sistema StreetCrown incluye las siguientes funcionalidades:
 - Registro, inicio y cierre de sesión
 - Creación y visualización de reseñas
 
-### Para el administrador:
+**Para el administrador:**
 - Gestión de productos (crear, editar, eliminar)
 - Gestión de categorías
 - Consulta y administración de pedidos
 
-### Alcance técnico:
+**Alcance técnico:**
 - Implementación bajo arquitectura MVC con Laravel 12
 - Persistencia de datos en MySQL mediante migraciones
 - Uso de Eloquent ORM para manejo de datos
@@ -49,22 +49,22 @@ El sistema StreetCrown incluye las siguientes funcionalidades:
 - Separación entre vistas de usuario y administrador
 
 
-## Beneficio
+### Beneficio
 
 StreetCrown permite digitalizar la gestión de un negocio de venta de gorras, facilitando tanto la experiencia del cliente como la administración del negocio.
 
-### Para los usuarios:
+**Para los usuarios:**
 - Acceso rápido y sencillo a un catálogo de productos
 - Proceso de compra intuitivo
 - Posibilidad de consultar pedidos y dejar opiniones
 
-### Para el negocio:
+**Para el negocio:**
 - Centralización de la información de productos y pedidos
 - Mejora en la organización y control de inventario
 - Automatización del proceso de ventas
 - Mayor alcance al operar en una plataforma web
 
-### A nivel tecnológico:
+**A nivel tecnológico:**
 - Sistema escalable y mantenible gracias al uso de arquitectura MVC
 - Código estructurado siguiendo buenas prácticas de desarrollo
 - Base sólida para futuras mejoras (pagos, recomendaciones, analítica)
