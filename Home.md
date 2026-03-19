@@ -17,6 +17,6 @@ Adicionalmente, cuenta con un panel de administración donde se pueden gestionar
 
 - [Entregable](Entregable)
 - [Guía de Estilo](Guía-de-Estilo)
-- [Reglas de programación](Reglas_de_Programación)
-- [Funcionalidades interesantes](Funcionalidades_Interesantes)
+- [Reglas de programación](Reglas-de-Programación)
+- [Funcionalidades interesantes](Funcionalidades-Interesantes)
 - [Pantallazos](Pantallazos)
