@@ -5,23 +5,16 @@
 
 ## Modelo verbal
 
-StreetCrown es una plataforma web de comercio electrónico enfocada en la venta de gorras.
+StreetCrown es una aplicación web de comercio electrónico enfocada en la venta de gorras.
 El sistema permite a los usuarios explorar un catálogo de productos, visualizar detalles, agregar productos al carrito, realizar pedidos y dejar reseñas.
 Adicionalmente, cuenta con un panel de administración que permite gestionar productos, categorías y pedidos.
 
 ### Actores
-**Usuario final:**
-- Navega el catálogo
-- Agrega productos al carrito
-- Realiza pedidos
-- Consulta historial de pedidos
-- Deja reseñas
 
-**Administrador:**
-- Gestiona productos (CRUD)
-- Gestiona categorías (CRUD)
-- Consulta pedidos
-- Administra el estado de pedidos
+- **Usuario final**: Persona que interactúa con la plataforma para explorar productos y realizar compras.
+
+- **Administrador**: Encargado de gestionar el contenido del sistema, incluyendo productos, categorías y pedidos.
+
 
 ### Alcance
 
@@ -37,14 +30,14 @@ El sistema StreetCrown incluye las siguientes funcionalidades:
 - Creación y visualización de reseñas
 
 **Para el administrador:**
-- Gestión de productos (crear, editar, eliminar)
-- Gestión de categorías
+- Gestión de productos (CRUD)
+- Gestión de categorías (CRUD)
 - Consulta y administración de pedidos
 
 **Alcance técnico:**
-- Implementación bajo arquitectura MVC con Laravel 12
-- Persistencia de datos en MySQL mediante migraciones
-- Uso de Eloquent ORM para manejo de datos
+- Implementación bajo arquitectura MVC con Laravel
+- Persistencia de datos en MySQL
+- Uso de Eloquent para manejo de datos
 - Uso de sesiones para la gestión del carrito de compras
 - Separación entre vistas de usuario y administrador
 
@@ -56,7 +49,7 @@ StreetCrown permite digitalizar la gestión de un negocio de venta de gorras, fa
 **Para los usuarios:**
 - Acceso rápido y sencillo a un catálogo de productos
 - Proceso de compra intuitivo
-- Posibilidad de consultar pedidos y dejar opiniones
+- Posibilidad de consultar pedidos y dejar y visualizar opiniones
 
 **Para el negocio:**
 - Centralización de la información de productos y pedidos
