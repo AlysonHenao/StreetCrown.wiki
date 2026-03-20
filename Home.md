@@ -1,22 +1,22 @@
 # StreetCrown 🧢
 
-## Descripción
+## Description
 
-StreetCrown es una aplicación web de comercio electrónico enfocada en la venta de gorras. 
-El sistema permite a los usuarios visualizar productos, agregarlos al carrito, realizar pedidos y dejar reseñas.
+StreetCrown is an e-commerce web application focused on the sale of caps.  
+The system allows users to view products, add them to the cart, place orders, and leave reviews.
 
-Adicionalmente, cuenta con un panel de administración donde se pueden gestionar productos, categorías y pedidos.
+Additionally, it includes an administration panel where products, categories, and orders can be managed.
 
-## Integrantes
+## Members
 
 - Alyson Dahiana Henao Fernández
 - Emmanuel Felipe Cortés Rincón
 - Samuel Moncada Mejia
 
-## Enlaces
+## Links
 
-- [Entregable](Entregable)
-- [Guía de Estilo](Guía-de-Estilo)
-- [Reglas de programación](Reglas-de-Programación)
-- [Funcionalidades interesantes](Funcionalidades-Interesantes)
-- [Pantallazos](Pantallazos)
+- [Deliverable](Deliverable)
+- [Style Guide](Style-Guide)
+- [Programming Rules](Programming-Rules)
+- [Interesting Features](Interesting-Features)
+- [Screenshots](Screenshots)
