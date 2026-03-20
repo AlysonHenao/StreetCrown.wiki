@@ -6,7 +6,7 @@
 2. All code in the project must be written in English.  
 3. Each file must include at the top (line 1) a comment with the name of the author of the code.  
 4. DRY principles must be applied and unnecessary duplication must be avoided.  
-5. Every change must respect these rules, as well as the [Style Guide](Guía-de-Estilo), before being pushed to the repository.  
+5. Every change must respect these rules, as well as the [Style Guide](Style-Guide), before being pushed to the repository.  
 
 
 ## 2. Naming conventions
