@@ -45,4 +45,4 @@ Laravel Pint must be executed in the following cases:
 ## Important note
 
 Laravel Pint does not replace the project's architecture or programming rules.  
-Pint is responsible for code formatting, while decisions about MVC structure, naming, route usage, organization of controllers, models, views, and dependencies are defined in the [Programming Rules](Reglas-de-Programación) page.
+Pint is responsible for code formatting, while decisions about MVC structure, naming, route usage, organization of controllers, models, views, and dependencies are defined in the [Programming Rules](Programming-Rules) page.
