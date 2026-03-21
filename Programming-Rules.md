@@ -11,18 +11,10 @@
 
 ## 2. Naming conventions
 
-1. Classes must be named using PascalCase.  
-   Example: ProductController.  
-
-2. Methods and variables must be named using camelCase.  
-   Example: $viewData, getFormattedDate().  
-
-3. Database columns must be named using snake_case.  
-   Example: created_at, category_id.  
-
-4. Route names must follow the entity.action format.  
-   Example: product.index, product.show.  
-
+1. Classes must be named using PascalCase. Example: ProductController.  
+2. Methods and variables must be named using camelCase. Example: $viewData, getFormattedDate().  
+3. Database columns must be named using snake_case. Example: created_at, category_id.  
+4. Route names must follow the entity.action format. Example: product.index, product.show.  
 5. Controllers must have the same name as the model they represent, which in turn corresponds to the domain entity.  
    Example: Entity Product → Model Product → Controller ProductController.  
 
@@ -83,3 +75,13 @@
 - The `main` branch represents the stable version of the project and should not be used for direct development. 
 - The `develop` branch is used to integrate the system’s shared foundation, global architectural adjustments, general configuration, common layouts, conventions, technical documentation, and changes that affect the entire team. 
 - The `feature/*` branches are used to implement specific, isolated features of the project. In this repository, `feature/catalog` is used for everything related to the catalog and product display; `feature/cart-orders` for the shopping cart and order flow; and `feature/admin-panel` for features exclusive to the admin panel. All development must first be carried out on the corresponding branch and then integrated via a pull request before being merged into main.
+
+
+## 10. Commit Message Conventions.
+
+1. The feat prefix must be used when implementing a new functionality. Example: feat: implement product catalog.
+2. The fix prefix must be used when correcting errors in the system. Example: fix: correct cart total calculation.
+3. The refactor prefix must be used for internal improvements without changing functionality. Example: refactor: simplify order validation logic.
+4. The style prefix must be used for formatting or visual changes without affecting logic. Example: style: format controller code.
+5. The docs prefix must be used for documentation changes only. Example: docs: update README with setup instructions.
+6. The chore prefix must be used for setup, configuration, or generated files without business logic. Example: chore: create base models and migrations.
