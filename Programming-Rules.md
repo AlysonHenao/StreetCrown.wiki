@@ -77,3 +77,9 @@
 
 1. Controllers must depend on interfaces when applicable.  
 2. Implementations must be registered in a Service Provider.  
+
+
+## 9. Using repository branches.
+- The `main` branch represents the stable version of the project and should not be used for direct development. 
+- The `develop` branch is used to integrate the system’s shared foundation, global architectural adjustments, general configuration, common layouts, conventions, technical documentation, and changes that affect the entire team. 
+- The `feature/*` branches are used to implement specific, isolated features of the project. In this repository, `feature/catalog` is used for everything related to the catalog and product display; `feature/cart-orders` for the shopping cart and order flow; and `feature/admin-panel` for features exclusive to the admin panel. All development must first be carried out on the corresponding branch and then integrated via a pull request before being merged into main.
