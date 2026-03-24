@@ -15,13 +15,6 @@ Laravel Pint is Laravel’s code formatter based on PHP-CS-Fixer, and it allows 
 The objective of using Laravel Pint is to reduce unnecessary differences between files written by different team members and ensure a cleaner, more readable, and homogeneous codebase.
 
 
-## Mandatory use in the project
-
-All team members must run Laravel Pint before making a commit or push to the repository.
-
-No changes should be uploaded to the repository without being previously formatted with Pint.
-
-
 ## Execution
 
 To run Laravel Pint across the entire project:
@@ -32,15 +25,6 @@ On Windows, if the previous command does not work, you can use:
 
 `vendor\bin\pint`
 
-
-## When it should be executed
-
-Laravel Pint must be executed in the following cases:
-- Before making a commit  
-- Before opening a pull request  
-- After refactoring code  
-- After resolving merge conflicts  
-- Before delivering a completed feature  
 
 ## Important note
 
