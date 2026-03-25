@@ -1,6 +1,7 @@
 # Deliverable 1
 
 ## Team Logo
+![fc6c1fb3-8832-41d0-87c1-de989c3f9cdc](https://github.com/user-attachments/assets/be10bd27-89be-4c99-95b4-6acb668efc91)
 
 
 ## Verbal Model
