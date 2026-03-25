@@ -63,6 +63,7 @@ StreetCrown enables the digitalization of a cap-selling business, improving both
 - Solid foundation for future improvements (payments, recommendations, analytics)  
 
 ## Class Diagram
+<img width="1760" height="1360" alt="Clase UML" src="https://github.com/user-attachments/assets/a3bdb0f6-2628-4ae6-98e4-c18c50a624db" />
 
 ## MVC Architecture Di
 <img width="720" height="1080" alt="StreetCrown_MVC ARQ" src="https://github.com/user-attachments/assets/bdb31182-36ed-4653-bf58-2ad32db44cbb" />
