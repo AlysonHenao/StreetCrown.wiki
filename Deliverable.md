@@ -68,5 +68,4 @@ StreetCrown enables the digitalization of a cap-selling business, improving both
 
 
 ## MVC Architecture Diagram
-![StreetCrown_MVC ARQ](https://github.com/user-attachments/assets/5fdeb904-ff20-4c51-9340-a8874af32237)
-"https://lucid.app/lucidchart/22f143b0-290d-439b-a6ca-bf620b2d592d/edit?viewport_loc=-1073%2C615%2C4955%2C2596%2CaFYBzbFaiuyot&invitationId=inv_f82e95b5-3f98-4495-a231-33a804cfb1db"
+![StreetCrown_MVC ARQ](<img width="1600" height="911" alt="image" src="https://github.com/user-attachments/assets/9d723e85-11f3-4830-a62b-1f4584ce53e8" />"
